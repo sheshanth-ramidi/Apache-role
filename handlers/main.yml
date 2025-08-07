@@ -1,0 +1,7 @@
+#SPDX-License-Identifier: MIT-0
+---
+# handlers file for apache
+- name: Restart apache
+  service:
+    name: apache2
+    state: restarted

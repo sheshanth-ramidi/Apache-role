@@ -1,0 +1,10 @@
+- name: Copy static file
+  copy:
+    src: hello.html
+    dest: /var/www/html/index.html
+ 
+- name: Deploy templated config
+  template:
+    src: apache.conf.j2
+    dest: /etc/apache2/apache2.conf
+  notify: restart apache 
